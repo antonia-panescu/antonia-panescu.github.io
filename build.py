@@ -214,6 +214,20 @@ def build():
         f'<meta property="og:image" content="{escape(prof["url"].rstrip("/") + prof["portrait"])}">'
         if prof.get("portrait") else ""
     )
+    # schema.org profile so search engines can tie the page to the same person's other profiles.
+    person = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": prof["name"],
+        "url": prof["url"],
+        "jobTitle": "PhD student",
+        "affiliation": {"@type": "CollegeOrUniversity", "name": "Yale University"},
+        "sameAs": [l["url"] for l in prof["links"]
+                   if l.get("url") and l["url"].startswith("https://") and l["label"] != "CV"],
+    }
+    if prof.get("portrait"):
+        person["image"] = prof["url"].rstrip("/") + prof["portrait"]
+    json_ld = json.dumps(person, ensure_ascii=False).replace("</", "<\\/")
     latest = "".join(
         f'<li><time datetime="{escape(n["date"])}">{escape(n.get("display_date") or month_year(n["date"]))}</time>'
         f'<span>{rich(n["text"])}</span></li>'
@@ -258,6 +272,7 @@ def build():
   <meta property="og:url" content="{escape(prof["url"])}">
   {og_image}
   <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{json_ld}</script>
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -337,6 +352,13 @@ def build():
 </html>
 """
     (ROOT / "index.html").write_text(html, encoding="utf-8")
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        f'  <url><loc>{escape(prof["url"])}</loc><lastmod>{date.today().isoformat()}</lastmod></url>\n'
+        '</urlset>\n',
+        encoding="utf-8",
+    )
     print(f"Wrote index.html — {len(pubs)} publications, {len(news)} news items")
 
 
