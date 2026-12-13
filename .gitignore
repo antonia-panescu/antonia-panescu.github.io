@@ -1,0 +1,10 @@
+# Private / local-only material — never publish
+WEBSITE_BRIEF.md
+*BRIEF*.md
+notes/
+private/
+drafts/
+
+# OS / editor
+.DS_Store
+__pycache__/

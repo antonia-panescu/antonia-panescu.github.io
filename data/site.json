@@ -1,0 +1,372 @@
+{
+  "_comment": "Single source of truth for the site. Edit this file, then run `python3 build.py`. Entries with \"draft\": true are kept here but left out of the built page. In text fields, **double asterisks** produce bold and [text](url) makes a link. Publications: `badge` is the short label above the thumbnail; `abstract` (or, if absent, `description`) is revealed by the ABS button. Contribution marks: end an author name with a symbol (*, †) and explain each symbol in the publication's `marks`.",
+  "profile": {
+    "name": "Antonia Panescu",
+    "affiliation": "PhD student · Yale University",
+    "title": "Antonia Panescu | Machine Learning for Biology",
+    "description": "Antonia Panescu is a PhD student in Computational Biology & Bioinformatics at Yale University, working at the intersection of machine learning and biology.",
+    "url": "https://antonia-panescu.github.io/",
+    "portrait": "/assets/images/portrait.jpg",
+    "portrait_alt": "Portrait of Antonia Panescu",
+    "about": ["I am a PhD student in Computational Biology & Bioinformatics at Yale University, co-advised by [Rex Ying](https://graph-and-geometric-learning.github.io/) and [John Tsang](https://www.tsanglab.org/). My research lies at the intersection of machine learning and biology, with the long-term goal of developing AI systems that can help us not only understand biological systems, but also design and ultimately control them.", "My background in biochemistry at Oxford first drew me to the molecular mechanisms of drug action. Since then, my research has expanded to generative models for [biomolecular design](#knitnet) and [atomistic foundation models](#zatom-2). I am now increasingly interested in extending these ideas beyond individual molecules to complex biological systems.", "What particularly excites me is the intersection of virtual cells, generative modelling and scientific reasoning: how can we build models that capture the complexity of living systems, and how can AI reason with these models to guide biological discovery? Ultimately, I hope to contribute to making biology a more predictive and programmable science."],
+    "about_short": ["I am a PhD student in Computational Biology & Bioinformatics at Yale University, co-advised by [Rex Ying](https://graph-and-geometric-learning.github.io/) and [John Tsang](https://www.tsanglab.org/). I work at the intersection of machine learning and biology, with the long-term goal of developing AI systems that can understand, design and ultimately control biological systems.", "Trained in biochemistry at Oxford, I began with the molecular mechanisms of drug action before moving towards generative models for biomolecular design and atomistic foundation models. My interests are increasingly expanding towards virtual cells and scientific reasoning, and I am particularly excited by the question of how AI can reason with models of biology to guide discovery and intervention."],
+    "links": [
+      { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=UysRW0wAAAAJ" },
+      { "label": "GitHub", "url": "https://github.com/antonia-panescu" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/antonia-panescu-489a82214/" },
+      { "label": "X", "url": "https://x.com/AF_Panescu" },
+      { "label": "CV", "url": null },
+      { "label": "Email", "url": "mailto:antonia.panescu@yale.edu" }
+    ]
+  },
+  "themes": [
+    {
+      "title": "Generative models & biomolecular design",
+      "text": "Learning representations and solving inverse design problems under physical and structural constraints."
+    },
+    {
+      "title": "Virtual cells & systems biology",
+      "text": "How biological states arise, change and respond to perturbation — with a particular interest in immunology."
+    },
+    {
+      "title": "Scientific reasoning & discovery",
+      "text": "AI agents that integrate evidence, interact with scientific models and tools, and reason reliably about biological questions."
+    }
+  ],
+  "publications": [
+    {
+      "featured": true,
+      "short": "KnitNet",
+      "title": "KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design",
+      "authors": ["Antonia Panescu", "Xin Wang", "Haoran Xu", "Qingyu Chen", "Carlos Oliver", "Rex Ying"],
+      "kind": "Preprint",
+      "badge": "Preprint",
+      "venue": "arXiv preprint arXiv:2611.33812, 2026",
+      "date": "2026-11-25",
+      "description": "An inference-time scaling framework that uses structural feedback to refine generated RNA sequences, adapting its search to satisfy target folding constraints in 2D and 3D.",
+      "abstract": "RNA inverse design seeks nucleotide sequences that fold into specified target structures. Existing methods rely on learned generators that can miss exact structural matches, especially beyond their training distributions, or on costly search over a vast, multimodal sequence space. Search is further complicated by globally coupled nucleotide interactions, as correcting one pairing error can create new errors beyond a fixed repair scope. To address this, we introduce KnitNet, an inference-time scaling framework that learns from verifier feedback to refine sequences for exact fold-back matching. Starting from candidates generated for a target secondary structure, KnitNet uses mismatched folds to infer nucleotide dependencies and adapt its joint repair strategy, while an online surrogate learns to predict which edits are promising. This makes search progressively more informed and compute-efficient. Crucially, KnitNet generalizes across RNA structural regimes by changing only the optimization signal to match the verifier required by each setting. Across five secondary-structure benchmarks, KnitNet increases exact solve rates by an average of 21 percentage points over continued sampling with 70% less time-to-solve. On OpenKnot57 specifically, KnitNet is the first method to achieve exact computational matches for all complex, pseudoknotted structures. Beyond 2D, KnitNet improves 3D structural self-consistency over per-target RL by 7.8% while being 39.3% faster, demonstrating generalization and effective inference-time scaling across RNA design regimes.",
+      "image": null,
+      "links": [
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2611.33812" },
+        { "label": "PDF", "url": "https://arxiv.org/pdf/2611.33812" },
+        { "label": "Code", "url": "https://github.com/antonia-panescu/KnitNet" },
+        { "label": "Video", "url": "https://www.youtube.com/watch?v=uT2eURcDv-A" }
+      ]
+    },
+    {
+      "featured": true,
+      "short": "Zatom-2",
+      "title": "Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains",
+      "authors": ["Miruna Cretu*", "Alex Abrudan†", "Antonia Panescu†", "Tynan Perez†", "Rishabh Anand†", "N. Benjamin Erichson", "Michael W. Mahoney", "Samuel Blau", "Joseph Jacobson", "Rafael Gómez-Bombarelli", "Rex Ying", "Tuomas Knowles", "Pietro Liò", "Alex Morehead*"],
+      "marks": {
+        "*": "Equally contributing lead and senior authors",
+        "†": "Equal core computational contributors"
+      },
+      "kind": "Preprint",
+      "badge": "Preprint",
+      "venue": "arXiv preprint arXiv:2610.11454, 2026",
+      "date": "2026-10-08",
+      "description": "Cross-domain atomistic pretraining that combines generative and predictive learning, enabling force-conditioned generation and transfer to data-scarce molecular and biological settings.",
+      "abstract": "Unified atomistic modeling has the potential to accelerate discovery in chemistry, materials science, and biology by bridging data-rich chemical domains and data-scarce biological contexts. However, existing generative approaches to atomistic modeling remain highly specialized to scientific disciplines (chemistry vs. biology) or do not leverage both high-volume organic (molecule) and inorganic (material) data for general-purpose pretraining. To this end, we introduce Zatom-2, an atomistic generative model pretrained on approximately five million structures from the OMol25 and OMat24 electronic structure datasets. Zatom-2 features a multiscale Transformer architecture coupled with conditional flow matching that supports force conditioning and foundational pretraining tasks such as generation, structure prediction, and prediction of molecular and material energies and forces. Empirically, Zatom-2 achieves better molecular distribution fidelity than Zatom-1 and achieves strong performance on existing molecule and material generation benchmarks. Zatom-2 demonstrates the ability to control sample generation across low- and high-force regimes, and enhances protein generation in a low-data setting through joint generative-predictive pretraining and transfer learning, increasing protein backbone designability in a length extrapolation setting from 67.8% without pretraining to 74.8% after finetuning on 2,000 protein domains.",
+      "image": null,
+      "links": [
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2610.11454" },
+        { "label": "PDF", "url": "https://arxiv.org/pdf/2610.11454" },
+        { "label": "Project", "url": "https://zatom-ai.github.io/nucleus" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "Benchmarking AI Agents for Addressing Scientific Challenges Across Scales",
+      "short": "SciAgentArena",
+      "authors": ["Tianyu Liu*", "Allen Xin Wang*", "Antonia Panescu*", "Lisa Xinyi Chen*", "Wenxin Long*", "Xinyu Wei*", "Yueqian Jing*", "Ziyao Zeng*", "Jihang Chen†", "Sihan Jiang†", "Ziqing Wang†", "Siyi Gu†", "Siyu Chen†", "Xinyang Hu†", "Haoran Shao†", "Leqi Xu†", "Wangjie Zheng†", "Zhiyuan Cao†", "Ada Fang†", "Botao Yu", "Kunyang Sun", "Rex Ying", "Arman Cohan", "Qingyu Chen", "Lingzhou Xue", "Kaize Ding", "Yuanqi Du", "Wengong Jin", "Zhuoran Yang", "Marinka Zitnik", "James Zou", "Hua Xu", "Hongyu Zhao"],
+      "marks": {
+        "*": "Equal contribution; jointly led the tasks",
+        "†": "Equal contribution as task contributors"
+      },
+      "kind": "Preprint",
+      "badge": "Preprint",
+      "venue": "arXiv preprint arXiv:2606.12736, 2026",
+      "date": "2026-06-10",
+      "description": "An interactive benchmark for evaluating how AI agents tackle realistic, multi-step scientific tasks, including the reliability and limitations of their reasoning and discovery workflows.",
+      "abstract": "AI agents are increasingly being developed to accelerate scientific discovery, yet their practical capabilities in real research settings remain poorly understood. Existing benchmarks for AI agents rarely capture the complexity, heterogeneity, and extended reasoning required by scientific work, whereas benchmarks for scientific tasks often reduce research to static, direct problems and provide limited support for interactive evaluation. Here, we introduce SciAgentArena, a systematic benchmark for evaluating AI agents in real-world scientific research scenarios drawn from emerging needs across multiple domains. SciAgentArena comprises approximately 200 tasks with stepwise verification and an interactive, agent-agnostic environment for assessing diverse AI agents. Using this benchmark, we find that current agents can contribute effectively to well-specified data-analysis workflows, particularly when the task structure and evaluation criteria are clear. However, their performance remains uneven across scientific contexts: agents struggle to generate genuinely novel insights, sustain self-directed exploration, and formulate robust solutions for open-ended research questions. We further characterize common failure modes across agents and identify opportunities for improving their reliability, autonomy, and scientific reasoning. Together, SciAgentArena provides a practical framework for measuring progress in AI agents for science and for guiding the design of future agents capable of addressing complex scientific challenges. Full codes, tasks, and datasets can be accessed via this link: https://sciagentarena.github.io/.",
+      "image": null,
+      "links": [
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2606.12736" },
+        { "label": "PDF", "url": "https://arxiv.org/pdf/2606.12736" },
+        { "label": "Project", "url": "https://sciagentarena.github.io/" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "Improving ABFE Calculations for GPCRs by Addressing Errors in Apo-State Representation",
+      "authors": ["Nithishwer Mouroug Anand", "Antonia-Florina Panescu", "Ronald M. A. Knegtel", "Ewa I. Chudyk", "Fabio Zuccotto", "Philip C. Biggin"],
+      "kind": "Journal article",
+      "badge": "JCTC",
+      "venue": "Journal of Chemical Theory and Computation 22(19), 10428–10444, 2026",
+      "date": "2026-10-13",
+      "description": "Computational strategies to improve binding free-energy calculations for GPCRs by accounting for errors in the unbound receptor state.",
+      "links": [
+        { "label": "Paper", "url": "https://doi.org/10.1021/acs.jctc.6c01161" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "Order-Agnostic Decoding for Sample-Efficient RNA Inverse Folding",
+      "authors": ["Antonia Panescu", "Shujun He", "Yixuan He", "Rex Ying"],
+      "kind": "Workshop paper",
+      "badge": "ICML Workshop",
+      "venue": "ICML 2026 GenBio and SPIGM Workshops (non-archival)",
+      "date": "2026-07-10",
+      "description": "Flexible decoding order for more sample-efficient RNA design.",
+      "links": [
+        { "label": "Paper", "url": "https://openreview.net/forum?id=3tWscvIMJG" },
+        { "label": "Code", "url": "https://github.com/antonia-panescu/Struct2SeQ_Order_Agnostic" },
+        { "label": "Workshop", "url": "https://genbio-workshop.github.io/2026/" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "CatalystBusters: A Physics-based Rejection Filter for Enzyme Variant Design",
+      "authors": ["Antonia Panescu", "Victor Batista"],
+      "kind": "Poster & software",
+      "badge": "Poster",
+      "venue": "ChemAI NYC, 2026",
+      "date": "2026-06-29",
+      "description": "A deterministic, physics-based triage method for rejecting structurally or chemically incompatible enzyme variants before synthesis.",
+      "links": [
+        { "label": "Poster", "url": "https://doi.org/10.5281/zenodo.21143901" },
+        { "label": "Code", "url": "https://github.com/antonia-panescu/CatalystBusters" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "Zatom-1: Towards a Multimodal Foundation Model for 3D Molecules and Materials",
+      "authors": ["Alex Morehead*", "Miruna Cretu*", "Antonia Panescu*", "Rishabh Anand*", "Maurice Weiler*", "Tynan Perez*", "Samuel Blau", "Steven Farrell", "Wahid Bhimji", "Anubhav Jain", "Hrushikesh Sahasrabuddhe", "Pietro Lio", "Tommi Jaakkola", "Rafael Gomez-Bombarelli", "Rex Ying†", "N. Benjamin Erichson†", "Michael W. Mahoney†"],
+      "marks": {
+        "*": "Equal contribution",
+        "†": "Equal advising"
+      },
+      "kind": "Workshop paper",
+      "badge": "ICLR Workshop",
+      "venue": "ICLR 2026 FM4Science Workshop; arXiv preprint arXiv:2602.22251",
+      "date": "2026-02-24",
+      "description": "A unified generative and predictive model for three-dimensional molecular and material structures.",
+      "abstract": "General-purpose 3D modeling in chemistry encompasses molecules and materials, requiring both generative and predictive capabilities. However, most existing AI approaches are optimized for a single domain (molecules or materials) and a single task (generation or prediction), which limits representation sharing and transfer. We introduce Zatom-1, a cross-domain, general-purpose model architecture that unifies generative and predictive learning of 3D molecules and materials. Zatom-1 is a deliberately simplified Transformer trained with a multimodal flow matching objective that jointly models discrete atom types and continuous 3D geometries. This approach supports scalable pretraining with predictable gains as model capacity increases, while enabling fast and stable sampling. We use cross-domain generative pretraining as a universal initialization for downstream multi-task prediction of properties, energies, and forces. Empirically, Zatom-1 outperforms or competes with specialized baselines on both multi-task generative and predictive benchmarks in data-controlled settings, while improving generative inference speed by more than an order of magnitude. Our experiments demonstrate positive predictive transfer between data domains from joint generative pretraining: modeling materials during generative pretraining improves molecular property prediction accuracy. Open-source code and model weights are freely available at https://github.com/Zatom-AI/zatom.",
+      "links": [
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2602.22251" },
+        { "label": "PDF", "url": "https://arxiv.org/pdf/2602.22251" },
+        { "label": "Code", "url": "https://github.com/Zatom-AI/zatom" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "Advancing AI Research Assistants with Expert-Involved Learning",
+      "short": "ARIEL",
+      "authors": ["Tianyu Liu*", "Simeng Han*", "Hanchen Wang*", "Xiao Luo", "Pan Lu", "Biqing Zhu†", "Yuge Wang†", "Keyi Li†", "Jiapeng Chen†", "Rihao Qu†", "Yufeng Liu†", "Xinyue Cui†", "Aviv Yaish†", "Yuhang Chen†", "Minsheng Hao†", "Chuhan Li†", "Kexing Li†", "Yinsheng Lu†", "Xinyu Wei†", "Qinzhe Xing†", "Antonia Panescu†", "Mengbo Wang†", "Vibha Annaswamy†", "Alicia Sanchez†", "Jack Cloherty†", "Arman Cohan", "Hua Xu", "Mark Gerstein", "James Zou", "Hongyu Zhao"],
+      "marks": {
+        "*": "Equal contribution",
+        "†": "Equal contribution as human experts"
+      },
+      "kind": "Preprint",
+      "badge": "Preprint",
+      "venue": "arXiv preprint arXiv:2505.04638, 2025",
+      "date": "2025-05-03",
+      "description": "An open-source framework for evaluating and improving AI research assistants on biomedical article summarisation and figure interpretation, with expert-in-the-loop evaluation.",
+      "abstract": "Large language models (LLMs) and large multimodal models (LMMs) promise to accelerate biomedical discovery, yet their reliability remains unclear. We introduce ARIEL (AI Research Assistant for Expert-in-the-Loop Learning), an open-source evaluation and optimization framework that pairs a curated multimodal biomedical corpus with expert-vetted tasks to probe two capabilities: full-length article summarization and fine-grained figure interpretation. Using uniform protocols and blinded PhD-level evaluation, we find that state-of-the-art models generate fluent but incomplete summaries, whereas LMMs struggle with detailed visual reasoning. We later observe that prompt engineering and lightweight fine-tuning substantially improve textual coverage, and a compute-scaled inference strategy enhances visual question answering. We build an ARIEL agent that integrates textual and visual cues, and we show it can propose testable mechanistic hypotheses. ARIEL delineates current strengths and limitations of foundation models, and provides a reproducible platform for advancing trustworthy AI in biomedicine.",
+      "links": [
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2505.04638" },
+        { "label": "PDF", "url": "https://arxiv.org/pdf/2505.04638" }
+      ]
+    },
+    {
+      "featured": true,
+      "title": "BC-Design: A Biochemistry-Aware Framework for Inverse Protein Design",
+      "authors": ["Xiangru Tang", "Fang Wu", "Yimeng Liu", "Xinwu Ye", "Anna Su", "Antonia Panescu", "Guanlue Li", "Daniel Shao", "Dong Xu", "Mark Gerstein"],
+      "kind": "Preprint",
+      "badge": "Preprint",
+      "venue": "bioRxiv preprint, 2025",
+      "date": "2025-11-24",
+      "description": "Inverse protein design that combines backbone geometry with continuous hydrophobicity and charge fields, improving sequence recovery and functional design.",
+      "abstract": "Inverse protein design (IPD) extends the classical problem of inverse protein folding (IPF) by not only recovering a sequence compatible with a given backbone geometry but also generating a range of new sequences that satisfy the physicochemical constraints required for a stable fold with a specified (often designed) function. Recent progress has incorporated biochemical properties as discrete per-residue features, but such localized signals cannot represent the continuous hydrophobic and electrostatic environments that span protein surfaces and interior volumes. Here we introduce BC-Design, a biochemistry-aware inverse design framework that integrates geometric structure with smoothly varying hydrophobicity and charge properties. The later are represented independent of residue coordinates, on compact point clouds sampled throughout protein surfaces and interiors. This formulation provides a natural spatial description of physicochemical environments and enriches structural cues without specifying amino-acid identities. On the CATH 4.2 benchmark, BC-Design achieves 90% sequence recovery and generalizes robustly across protein lengths, contact-order regimes, and major fold classes. Masking experiments further demonstrate an interpretable fidelity-diversity control: full biochemical context yields high-fidelity reconstructions, whereas withholding information enables exploratory variant generation. Beyond diagnostic benchmarks, BC-Design demonstrably improves functional design outcomes across diverse settings. It increases enzyme-substrate affinity, enhances peptide-receptor design accuracy, and achieves state-of-the-art recovery and structural fidelity in antibody loop (CDRH3) modeling. In these applications, the model not only reconstructs native-like sequences but also proposes plausible functional variants that preserve catalytic or binding geometry--such as generating CDRH3 loops that maintain antigen-contact configurations while offering new sequence solutions. These results show that integrating continuous physicochemical properties with structural geometry enables practical, function-oriented protein design, going beyond backbone-conditioned recovery.",
+      "links": [
+        { "label": "bioRxiv", "url": "https://doi.org/10.1101/2024.10.28.620755" }
+      ]
+    }
+  ],
+  "talks": [
+    {
+      "date": "2026-11-05",
+      "title": "The Struct2SeQ-OA method for RNA inverse folding",
+      "event": "Eterna Town Hall",
+      "links": [{"label": "Announcement", "url": "https://eternagame.org/news/16569676"}]
+    },
+    {
+      "date": "2026-10-14",
+      "title": "KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design",
+      "event": "Eterna Town Hall",
+      "links": [
+        {"label": "Video", "url": "https://www.youtube.com/watch?v=uT2eURcDv-A"},
+        {"label": "Announcement", "url": "https://eternagame.org/news/16535855"}
+      ]
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-11-25",
+      "text": "Our preprint **KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design** is now on arXiv.",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2611.33812" }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "text": "Our method, **Struct2SeQ-OA**, performed the best out of all AI methods in the OpenKnot Round 9 competition.",
+      "links": [
+        { "label": "Announcement", "url": "https://eternagame.org/news/16569676" }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "text": "Presented **KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design** at the Eterna Town Hall.",
+      "links": [
+        { "label": "Recording", "url": "https://www.youtube.com/watch?v=uT2eURcDv-A" },
+        { "label": "Announcement", "url": "https://eternagame.org/news/16535855" }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "text": "Our work on improving absolute binding free-energy calculations for GPCRs was published in **JCTC**.",
+      "links": [
+        { "label": "Paper", "url": "https://doi.org/10.1021/acs.jctc.6c01161" }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "text": "**Zatom-2**, our work on multitask pretraining of atomistic generative models, is now on arXiv.",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2610.11454" }
+      ]
+    },
+    {
+      "date": "2026-08",
+      "display_date": "Summer 2026",
+      "text": "Spent the summer at **Lawrence Berkeley National Laboratory**, working on atomistic foundation models and biomolecular design.",
+      "links": [
+        { "label": "Post", "url": "https://www.linkedin.com/posts/antonia-panescu-489a82214_a-lab-with-a-view-excited-to-spend-my-summer-activity-7469765188951506945-IXxI" }
+      ]
+    },
+    {
+      "date": "2026-07-10",
+      "text": "Presented **Order-Agnostic Decoding for Sample-Efficient RNA Inverse Folding** at the ICML 2026 GenBio Workshop in Seoul, South Korea.",
+      "links": [
+        { "label": "Paper", "url": "https://openreview.net/forum?id=3tWscvIMJG" },
+        { "label": "Code", "url": "https://github.com/antonia-panescu/Struct2SeQ_Order_Agnostic" },
+        { "label": "Workshop", "url": "https://genbio-workshop.github.io/2026/" }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "text": "Presented a poster on **CatalystBusters**, a physics-based filter for enzyme variant design, at ChemAI NYC 2026 at NYU.",
+      "links": [
+        { "label": "Poster", "url": "https://doi.org/10.5281/zenodo.21143901" },
+        { "label": "Code", "url": "https://github.com/antonia-panescu/CatalystBusters" },
+        { "label": "Conference", "url": "https://wp.nyu.edu/sccpc/chemai/" }
+      ]
+    },
+    {
+      "date": "2026-06-10",
+      "text": "Our collaborative work on benchmarking AI agents in realistic scientific workflows, **SciAgentArena**, is now available.",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2606.12736" },
+        { "label": "Project", "url": "https://sciagentarena.github.io/" }
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "text": "Introduced **Zatom-1**, a multimodal foundation model for 3D molecules and materials, as part of a collaborative research effort.",
+      "links": [
+        { "label": "Paper", "url": "https://arxiv.org/abs/2602.22251" },
+        { "label": "Code", "url": "https://github.com/Zatom-AI/zatom" }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "when": "Summer 2026",
+      "what": "Visiting Research Fellow",
+      "where": "Lawrence Berkeley National Laboratory",
+      "logo": "/assets/images/logos/berkeley-lab.png",
+      "detail": "Generative atomistic foundation models (Zatom-2), with [Alex Morehead](https://amorehead.github.io/)."
+    },
+    {
+      "when": "2024 – 2025",
+      "what": "Master's research project",
+      "where": "University of Oxford",
+      "logo": "/assets/images/logos/oxford.png",
+      "detail": "[Philip Biggin](https://www.bioch.ox.ac.uk/bigginlab)'s group, Kavli Institute for NanoScience Discovery. Molecular dynamics and quantum-mechanical simulations of a membrane transporter."
+    },
+    {
+      "when": "Summer 2024",
+      "what": "Chemers Neustein Summer Undergraduate Research Fellow",
+      "where": "The Rockefeller University",
+      "logo": "/assets/images/logos/rockefeller.png",
+      "detail": "[Jiankun Lyu](https://lyulab.org/)'s lab. Large-scale docking for small-molecule discovery."
+    },
+    {
+      "when": "Summer 2023",
+      "what": "Amgen Scholar",
+      "where": "MRC Laboratory of Molecular Biology, Cambridge",
+      "logo": "/assets/images/logos/mrc.png",
+      "detail": "[Radu Aricescu](https://mrclmb.ac.uk/research-leaders/radu-aricescu/)'s lab. Nanobody screening and cryo-EM."
+    }
+  ],
+  "education": [
+    {
+      "when": "2025 – Present",
+      "what": "PhD, Computational Biology & Bioinformatics",
+      "where": "Yale University",
+      "logo": "/assets/images/logos/yale.png",
+      "detail": "Co-advised by [Rex Ying](https://graph-and-geometric-learning.github.io/) and [John Tsang](https://www.tsanglab.org/)."
+    },
+    {
+      "when": "2021 – 2025",
+      "what": "Master of Biochemistry, First Class Honours",
+      "where": "University of Oxford, Magdalen College",
+      "logo": "/assets/images/logos/oxford.png",
+      "detail": ""
+    }
+  ],
+  "awards": [
+    {
+      "when": "2026",
+      "what": "AAUW International Doctorate Fellowship",
+      "where": "American Association of University Women",
+      "detail": ""
+    },
+    {
+      "when": "2022 – 2025",
+      "what": "Magdalen Demy Fellowship",
+      "where": "Magdalen College, Oxford",
+      "detail": "Awarded annually for academic results in university examinations."
+    },
+    {
+      "when": "2021 – 2025",
+      "what": "Edward Jenner Scholarship",
+      "where": "University of Oxford",
+      "detail": "First recipient; awarded for academic merit."
+    },
+    {
+      "when": "2021 – 2025",
+      "what": "Palgrave Brown Scholarship",
+      "where": "University of Oxford",
+      "detail": "Awarded to one student per academic year."
+    },
+    {
+      "when": "2017 – 2021",
+      "what": "National Olympiad medals",
+      "where": "Romania",
+      "detail": "Biology, Chemistry, Physics, and Astronomy & Astrophysics."
+    }
+  ]
+}
