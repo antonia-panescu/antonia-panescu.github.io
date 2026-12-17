@@ -79,7 +79,7 @@
       "title": "KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design",
       "authors": ["Antonia Panescu", "Xin Wang", "Haoran Xu", "Qingyu Chen", "Carlos Oliver", "Rex Ying"],
       "kind": "Conference paper",
-      "badge": "ICLR",
+      "badge": "ICLR 2027",
       "venue": "ICLR 2027; arXiv preprint arXiv:2611.33812",
       "date": "2026-11-25",
       "description": "An inference-time scaling framework that uses structural feedback to refine generated RNA sequences, adapting its search to satisfy target folding constraints in 2D and 3D.",
@@ -101,9 +101,9 @@
         "*": "Equally contributing lead and senior authors",
         "†": "Equal core computational contributors"
       },
-      "kind": "Preprint",
-      "badge": "Preprint",
-      "venue": "arXiv preprint arXiv:2610.11454, 2026",
+      "kind": "Conference paper",
+      "badge": "ICLR 2027",
+      "venue": "ICLR 2027; arXiv preprint arXiv:2610.11454",
       "date": "2026-10-08",
       "description": "Cross-domain atomistic pretraining that combines generative and predictive learning, enabling force-conditioned generation and transfer to data-scarce molecular and biological settings.",
       "abstract": "Unified atomistic modeling has the potential to accelerate discovery in chemistry, materials science, and biology by bridging data-rich chemical domains and data-scarce biological contexts. However, existing generative approaches to atomistic modeling remain highly specialized to scientific disciplines (chemistry vs. biology) or do not leverage both high-volume organic (molecule) and inorganic (material) data for general-purpose pretraining. To this end, we introduce Zatom-2, an atomistic generative model pretrained on approximately five million structures from the OMol25 and OMat24 electronic structure datasets. Zatom-2 features a multiscale Transformer architecture coupled with conditional flow matching that supports force conditioning and foundational pretraining tasks such as generation, structure prediction, and prediction of molecular and material energies and forces. Empirically, Zatom-2 achieves better molecular distribution fidelity than Zatom-1 and achieves strong performance on existing molecule and material generation benchmarks. Zatom-2 demonstrates the ability to control sample generation across low- and high-force regimes, and enhances protein generation in a low-data setting through joint generative-predictive pretraining and transfer learning, increasing protein backbone designability in a length extrapolation setting from 67.8% without pretraining to 74.8% after finetuning on 2,000 protein domains.",
@@ -253,12 +253,11 @@
   "news": [
     {
       "date": "2026-12-17",
-      "text": "[KnitNet](https://arxiv.org/abs/2611.33812) was accepted at **ICLR 2027**. See you in SF!"
+      "text": "[KnitNet](https://arxiv.org/abs/2611.33812) and [Zatom-2](https://arxiv.org/abs/2610.11454) were accepted at **ICLR 2027**. See you in SF!"
     },
     {
       "date": "2026-12-04",
-      "text": "Our preprint **General-purpose language models predict variant effects across molecular systems**, introducing the MutaBench benchmark, is now on arXiv.",
-      "links": [{ "label": "Paper", "url": "https://arxiv.org/abs/2612.07874" }]
+      "text": "Our preprint [MutaBench](https://arxiv.org/abs/2612.07874) is now on arXiv."
     },
     {
       "date": "2026-11-25",
