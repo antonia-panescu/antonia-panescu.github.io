@@ -60,7 +60,7 @@
 <p>What particularly excites me is the intersection of virtual cells, generative modelling and scientific reasoning: how can we build models that capture the complexity of living systems, and how can AI reason with these models to guide biological discovery? Ultimately, I hope to contribute to making biology a more predictive and programmable science.</p></div>
       <aside class="latest" aria-label="Latest news">
         <p class="eyebrow">Latest</p>
-        <ul><li><time datetime="2026-11-25">Nov 2026</time><span>Our preprint <strong>KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design</strong> is now on arXiv.</span></li><li><time datetime="2026-11-05">Nov 2026</time><span>Our method, <strong>Struct2SeQ-OA</strong>, performed the best out of all AI methods in the OpenKnot Round 9 competition.</span></li></ul>
+        <ul><li><time datetime="2026-12-17">Dec 2026</time><span><a href="https://arxiv.org/abs/2611.33812">KnitNet</a> was accepted at <strong>ICLR 2027</strong>. See you in SF!</span></li><li><time datetime="2026-12-04">Dec 2026</time><span>Our preprint <strong>General-purpose language models predict variant effects across molecular systems</strong>, introducing the MutaBench benchmark, is now on arXiv.</span></li></ul>
         <a class="more" href="#news">All news</a>
       </aside>
     </section>
@@ -72,16 +72,30 @@
 
       <h3 class="sub-title">Selected work</h3>
       <div class="pub-list">
-      <article class="pub" id="knitnet">
+      <article class="pub" id="mutabench">
         <div class="pub-side">
           <span class="badge">Preprint</span>
+          
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title">General-purpose language models predict variant effects across molecular systems</h3>
+          <div class="authors"><span class="authors-short">Yanjie Huang<sup>†</sup>, Mengyan Chen<sup>†</sup>, Yunpeng Xia<sup>†</sup>, <span class="me">Antonia Panescu</span><sup>†</sup>, and <button type="button" class="more-authors">8 more authors</button></span><span class="authors-full" hidden>Yanjie Huang<sup>†</sup>, Mengyan Chen<sup>†</sup>, Yunpeng Xia<sup>†</sup>, <span class="me">Antonia Panescu</span><sup>†</sup>, Yueyang Tang, Junxi Wang, Yi Zhu, Xi Chen, Xuefeng Liu, Li Erran Li, Shuangjia Zheng<sup>*</sup>, and Rex Ying<sup>*</sup></span></div>
+          <p class="marks">† Equal contribution<span aria-hidden="true"> · </span>* Corresponding authors</p>
+          <p class="venue">arXiv preprint arXiv:2612.07874, 2026</p>
+          <div class="btns"><button type="button" class="btn abs-btn" aria-expanded="false" aria-controls="abs-mutabench">Abs</button><a class="btn" href="https://arxiv.org/abs/2612.07874">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2612.07874">PDF</a></div>
+          <div class="abs-panel" id="abs-mutabench" hidden><p>General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledge and reasoning underpin this performance.</p></div>
+        </div>
+      </article>
+      <article class="pub" id="knitnet">
+        <div class="pub-side">
+          <span class="badge">ICLR</span>
           
         </div>
         <div class="pub-body">
           <h3 class="pub-title">KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design</h3>
           <div class="authors"><span class="me">Antonia Panescu</span>, Xin Wang, Haoran Xu, Qingyu Chen, Carlos Oliver, and Rex Ying</div>
           
-          <p class="venue">arXiv preprint arXiv:2611.33812, 2026</p>
+          <p class="venue">ICLR 2027; arXiv preprint arXiv:2611.33812</p>
           <div class="btns"><button type="button" class="btn abs-btn" aria-expanded="false" aria-controls="abs-knitnet">Abs</button><a class="btn" href="https://arxiv.org/abs/2611.33812">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2611.33812">PDF</a><a class="btn" href="https://github.com/antonia-panescu/KnitNet">Code</a><a class="btn" href="https://www.youtube.com/watch?v=uT2eURcDv-A">Video</a></div>
           <div class="abs-panel" id="abs-knitnet" hidden><p>RNA inverse design seeks nucleotide sequences that fold into specified target structures. Existing methods rely on learned generators that can miss exact structural matches, especially beyond their training distributions, or on costly search over a vast, multimodal sequence space. Search is further complicated by globally coupled nucleotide interactions, as correcting one pairing error can create new errors beyond a fixed repair scope. To address this, we introduce KnitNet, an inference-time scaling framework that learns from verifier feedback to refine sequences for exact fold-back matching. Starting from candidates generated for a target secondary structure, KnitNet uses mismatched folds to infer nucleotide dependencies and adapt its joint repair strategy, while an online surrogate learns to predict which edits are promising. This makes search progressively more informed and compute-efficient. Crucially, KnitNet generalizes across RNA structural regimes by changing only the optimization signal to match the verifier required by each setting. Across five secondary-structure benchmarks, KnitNet increases exact solve rates by an average of 21 percentage points over continued sampling with 70% less time-to-solve. On OpenKnot57 specifically, KnitNet is the first method to achieve exact computational matches for all complex, pseudoknotted structures. Beyond 2D, KnitNet improves 3D structural self-consistency over per-target RL by 7.8% while being 39.3% faster, demonstrating generalization and effective inference-time scaling across RNA design regimes.</p></div>
         </div>
@@ -226,6 +240,20 @@
       <h2 id="news-h" class="section-title">News</h2>
       <ol class="news-list">
         <li class="news-item">
+          <time datetime="2026-12-17">Dec 2026</time>
+          <div>
+            <p><a href="https://arxiv.org/abs/2611.33812">KnitNet</a> was accepted at <strong>ICLR 2027</strong>. See you in SF!</p>
+            
+          </div>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-12-04">Dec 2026</time>
+          <div>
+            <p>Our preprint <strong>General-purpose language models predict variant effects across molecular systems</strong>, introducing the MutaBench benchmark, is now on arXiv.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2612.07874">Paper</a></p>
+          </div>
+        </li>
+        <li class="news-item">
           <time datetime="2026-11-25">Nov 2026</time>
           <div>
             <p>Our preprint <strong>KnitNet: Learning to Search at Inference Time for Exact RNA Inverse Design</strong> is now on arXiv.</p>
@@ -252,7 +280,8 @@
             <p>Our work on improving absolute binding free-energy calculations for GPCRs was published in <strong>JCTC</strong>.</p>
             <p class="links"><a href="https://doi.org/10.1021/acs.jctc.6c01161">Paper</a></p>
           </div>
-        </li>
+        </li></ol>
+      <details class="earlier"><summary>Earlier news</summary><ol class="news-list">
         <li class="news-item">
           <time datetime="2026-10-08">Oct 2026</time>
           <div>
@@ -266,8 +295,7 @@
             <p>Spent the summer at <strong>Lawrence Berkeley National Laboratory</strong>, working on atomistic foundation models and biomolecular design.</p>
             <p class="links"><a href="https://www.linkedin.com/posts/antonia-panescu-489a82214_a-lab-with-a-view-excited-to-spend-my-summer-activity-7469765188951506945-IXxI">Post</a></p>
           </div>
-        </li></ol>
-      <details class="earlier"><summary>Earlier news</summary><ol class="news-list">
+        </li>
         <li class="news-item">
           <time datetime="2026-07-10">Jul 2026</time>
           <div>
